@@ -65,11 +65,16 @@ void habilidadeOctaedro() {
 
 int main() {
     // ===============================
-    // NÍVEL NOVATO - Tabuleiro 5x5
+    // Nível Novato - Posicionamento dos Navios Tabuleiro
     // ===============================
+
+    // Sugestão: Declare uma matriz bidimensional para representar o tabuleiro (Ex: int tabuleiro[5][5];).
     int tabuleiroNovato[TAM_INICIAL][TAM_INICIAL] = {0};
 
     printf("=== Batalha Naval - Nível Novato ===\n\n");
+
+    // Sugestão: Posicione dois navios no tabuleiro, um verticalmente e outro horizontalmente.
+    // Sugestão: Utilize `printf` para exibir as coordenadas de cada parte dos navios.
 
     // Navio vertical na coluna 1
     printf("Posicionando Navio Vertical:\n");
@@ -89,9 +94,12 @@ int main() {
     exibirTabuleiro(TAM_INICIAL, tabuleiroNovato);
 
     // ============================================
-    // NÍVEL AVENTUREIRO - Tabuleiro 10x10
+    // Nível Aventureiro - Expansão do Tabuleiro e Posicionamento Diagona
     // ============================================
     int tabuleiroAvancado[TAM_AVANCADO][TAM_AVANCADO] = {0};
+
+     // Sugestão: Expanda o tabuleiro para uma matriz 10x10.
+     // Sugestão: Exiba o tabuleiro completo no console, mostrando 0 para posições vazias e 3 para posições ocupadas.
 
     printf("\n\n=== Batalha Naval - Nível Aventureiro ===\n\n");
 
@@ -108,6 +116,8 @@ int main() {
         tabuleiroAvancado[6][j] = 3;
         printf("(%d, %d)\n", 6, j);
     }
+
+    // Sugestão: Posicione quatro navios no tabuleiro, incluindo dois na diagonal.
 
     // Navio diagonal ↘
     printf("\nPosicionando Navio Diagonal ↘:\n");
@@ -128,8 +138,13 @@ int main() {
     exibirTabuleiro(TAM_AVANCADO, tabuleiroAvancado);
 
     // ============================================
-    // NÍVEL MESTRE - Habilidades Especiais
+    // Nível Mestre - Habilidades Especiais com Matrizes
     // ============================================
+
+    // Sugestão: Crie matrizes para representar habilidades especiais como cone, cruz, e octaedro.
+    // Sugestão: Utilize estruturas de repetição aninhadas para preencher as áreas afetadas por essas habilidades no tabuleiro.
+    // Sugestão: Exiba o tabuleiro com as áreas afetadas, utilizando 0 para áreas não afetadas e 1 para áreas atingidas.
+
     printf("\n\n=== Batalha Naval - Nível Mestre ===\n");
     habilidadeCone();
     habilidadeCruz();
